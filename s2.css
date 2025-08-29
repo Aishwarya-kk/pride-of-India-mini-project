@@ -1,0 +1,48 @@
+
+body{
+    background-image: url("https://tse3.mm.bing.net/th/id/OIP.0ehNbvweAFVhwiB4zJRPjQHaEo?pid=Api&P=0&h=180");
+}
+
+
+#b{
+    width:600px;
+    height: 600px;
+    filter:drop-shadow(2px 2px 20px rgb(190, 62, 83));
+    display: flex;
+    justify-content: center;
+    border-radius: 50%;
+    margin-left:500px
+   
+}
+#b:hover{
+    width:800px;
+    height: 800px;
+    filter:drop-shadow(2px 2px 80px white);
+    display: flex;
+    justify-content: center;
+    margin-left:900px;
+    transition: margin-left 2s ease-in-out 0.9s;
+    /* background-image: url("https://rare-gallery.com/mocahbig/461625-Undertale-dog-pixel-art-pixels-digital-art-motivational.png");
+    background-size: contain;
+     padding-right: 200px ; */
+     padding: 10px;
+     
+}
+button{
+    text-decoration: none;
+}
+ h2{
+       font-size: 50px;
+        font-style: oblique;
+ font-weight:bold;
+  text-align: center;
+  color: aliceblue;
+  margin-top:0;
+  animation: wave 2s infinite ease-in-out;
+}
+@keyframes wave {
+  0%,100%{transform: rotate(0deg);}
+  25%{transform: rotate(5deg);}
+  75%{transform: rotate(-5deg);}
+
+}

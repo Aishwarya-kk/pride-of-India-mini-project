@@ -1,0 +1,54 @@
+body{
+    background-image: url("https://thumbs.dreamstime.com/b/white-peacock-beautiful-black-background-illustration-90543765.jpg");
+    background-size: contain;
+}
+
+
+
+
+
+
+
+img{
+    width:800px;
+    height: 800px;
+    filter:drop-shadow(2px 2px 20px black);
+    display: flex;
+    justify-content: center;
+    border-radius: 30%;
+   
+}
+
+
+img:hover{
+    width:800px;
+    height: 800px;
+    filter:drop-shadow(2px 2px 80px white);
+    display: flex;
+    justify-content: center;
+    margin-left:900px;
+    transition: margin-left 2s ease-in-out 0.9s;
+    /* background-image: url("https://rare-gallery.com/mocahbig/461625-Undertale-dog-pixel-art-pixels-digital-art-motivational.png");
+    background-size: contain;
+     padding-right: 200px ; */
+     padding: 10px;
+     
+}
+button{
+    text-decoration: none;
+}
+   h1{
+       font-size: 50px;
+        font-style: oblique;
+ font-weight:bold;
+  text-align: center;
+  color: aliceblue;
+  margin-top:0;
+  animation: wave 2s infinite ease-in-out;
+}
+@keyframes wave {
+  0%,100%{transform: rotate(0deg);}
+  25%{transform: rotate(5deg);}
+  75%{transform: rotate(-5deg);}
+
+}
